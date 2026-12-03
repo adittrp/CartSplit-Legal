@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CartSplit privacy policy</title>
+  <meta name="description" content="What the CartSplit Chrome extension reads, what it keeps, what it sends, and what it never does." />
+  <link rel="icon" href="assets/icon-128.png" />
+  <link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="./"><img src="assets/icon-128.png" alt="" /> CartSplit</a>
+      <nav>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap prose">
+    <h1>CartSplit privacy policy</h1>
+    <p class="updated">Last updated: December 2, 2026</p>
+
+    <p>CartSplit is a Chrome extension. It splits an online grocery or delivery order among the people you shop with. This policy covers what it reads, what it keeps, what it sends, and what it never does.</p>
+
+    <h2>In short</h2>
+    <ul>
+      <li>CartSplit saves your households, orders and splits in your browser. There are no CartSplit accounts or servers, and nothing is uploaded to the developer.</li>
+      <li><strong>No analytics or telemetry of any kind.</strong> No ads, no tracking, and nothing is sold or shared.</li>
+      <li>Spending insights and Smart auto-assign learning are computed on your device from your own saved orders.</li>
+      <li>CartSplit Pro is optional: a one-time $4.99 purchase, with no subscription. A 7-day free trial needs only an email. Payment goes through ExtensionPay and Stripe: ExtensionPay gets your email and your payment and trial status, and Stripe handles your card. CartSplit never sees your card details.</li>
+    </ul>
+
+    <h2>What CartSplit reads</h2>
+    <p>CartSplit reads your cart only on stores you enable, and only while you're on that store's website:</p>
+    <ul>
+      <li>the cart items shown on the page: names, quantities and prices;</li>
+      <li>the store's own replies to its cart requests on that page (for example, the updated cart after you add an item);</li>
+      <li>the order summary: subtotal, fees, tip, tax and total, including any gift card or account credit amount the summary shows.</li>
+    </ul>
+    <p><strong>Live cart updates.</strong> This setting is on by default. With it on, CartSplit may load a store's cart page once, using your existing session, after you change your cart elsewhere on that site. It only reads that page. Turn it off under Stores.</p>
+    <p><strong>extensionpay.com.</strong> CartSplit includes ExtensionPay's small script for extensionpay.com pages. It passes "paid" and "trial started" messages from ExtensionPay's own checkout and trial pages to CartSplit, so Pro turns on straight away. It reads nothing else on those pages.</p>
+    <p>CartSplit never reads or saves:</p>
+    <ul>
+      <li>passwords, cookies, card numbers or bank details;</li>
+      <li>your delivery address;</li>
+      <li>the full content of pages;</li>
+      <li>your browsing history.</li>
+    </ul>
+
+    <h2>What CartSplit saves, and where</h2>
+    <p>CartSplit saves the following in Chrome's extension storage on your computer (<code>chrome.storage.local</code>):</p>
+    <ul>
+      <li>your households and the names you type for the people in them;</li>
+      <li>your orders: the store, item names, quantities, prices and order totals (with any gift card or credit amount the store's summary showed), who each item is assigned to, who paid, and any final receipt total you enter;</li>
+      <li>Venmo usernames, Cash App $cashtags and PayPal.me names you add for people, used only to build payment links;</li>
+      <li>payments you record with Settle up;</li>
+      <li>Smart auto-assign rules you add, splits you chose to reuse, and which items you marked taxable;</li>
+      <li>your settings, and your last known Pro status (so Pro keeps working offline).</li>
+    </ul>
+    <p>None of this leaves your computer, and CartSplit doesn't copy it to Chrome sync.</p>
+    <p><strong>ExtensionPay's synced storage.</strong> ExtensionPay's code inside CartSplit keeps its own items in Chrome's synced extension storage (<code>chrome.storage.sync</code>). If you use Chrome sync, Chrome copies them to your other signed-in browsers:</p>
+    <ul>
+      <li>the time CartSplit was installed;</li>
+      <li>once you open checkout, the trial or Restore purchase: a purchase key that ExtensionPay issued for this browser;</li>
+      <li>ExtensionPay's last answer about your purchase: whether you've paid, when you paid or started the trial, and the email you used.</li>
+    </ul>
+
+    <h2>What CartSplit sends, and to whom</h2>
+    <p>Nothing goes to the CartSplit developer.</p>
+    <ul>
+      <li><strong>Live cart updates</strong> (above) go to the store's own website, which already holds that cart.</li>
+      <li><strong>CartSplit Pro</strong> (only after you open checkout, the trial or Restore purchase):
+        <ul>
+          <li>CartSplit asks extensionpay.com whether you've paid or started a trial, using the purchase key above.</li>
+          <li>Checkout, the trial and Restore purchase open ExtensionPay's and Stripe's own pages. What you enter there, such as your email and card, goes to them under their own terms, not to CartSplit.</li>
+          <li>ExtensionPay keeps your email and your payment and trial status. That lets it tell CartSplit you have Pro, and lets you restore it on another browser.</li>
+        </ul>
+      </li>
+      <li><strong>Payment links</strong> (Pro) open Venmo, Cash App or PayPal in a new tab, only when you click one. A link carries the amount and the username or name you added. For Venmo it also carries a short note naming the newest order, such as "CartSplit: H-E-B 11/22". From then on you're on that service's site.</li>
+      <li><strong>Export</strong> and <strong>Save as image</strong> (Pro) save a file to your computer. Where it goes from there is up to you.</li>
+      <li><strong>Copy breakdown</strong> copies a text summary of the split to your clipboard. Where you paste it is up to you.</li>
+    </ul>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li><strong>Delete one order:</strong> open Saved orders and delete it.</li>
+      <li><strong>Remove a payment username:</strong> clear it under Balances → Payment usernames and save. This works with or without Pro.</li>
+      <li><strong>Stop CartSplit reading a store:</strong> turn the store off under Stores. This also withdraws Chrome's site access for that store. H-E-B access comes with the install, so to stop CartSplit reading H-E-B, remove the extension.</li>
+      <li><strong>Delete everything:</strong> remove the extension from Chrome. This deletes everything CartSplit saved in this browser. A Pro purchase stays on record with ExtensionPay under your email, so you can restore it later.</li>
+    </ul>
+
+    <h2>Permissions CartSplit asks for</h2>
+    <table>
+      <thead>
+        <tr><th scope="col">Permission</th><th scope="col">Why</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>storage</code></td><td>To save your households, orders and settings in your browser. ExtensionPay's code also uses it for its items above.</td></tr>
+        <tr><td><code>scripting</code></td><td>To run the cart reader only on stores you've enabled.</td></tr>
+        <tr><td><code>sidePanel</code></td><td>To show the split beside the store page.</td></tr>
+        <tr><td>Site access for heb.com (at install)</td><td>To read your H-E-B cart.</td></tr>
+        <tr><td>Site access for each other store (only when you enable that store)</td><td>To read that store's cart.</td></tr>
+        <tr><td>ExtensionPay's script on extensionpay.com</td><td>To pass "paid" and "trial started" from ExtensionPay's pages to CartSplit, as ExtensionPay requires. Chrome lists it as access to extensionpay.com.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Children</h2>
+    <p>CartSplit isn't directed at children and doesn't knowingly collect anyone's personal information.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be posted here with a new date. Any change to what CartSplit collects will also be noted in the extension's release notes.</p>
+
+    <h2>Contact</h2>
+    <p>Email <a href="mailto:adittrp08@gmail.com">adittrp08@gmail.com</a>, or open an issue at <a href="https://github.com/adittrp/CartSplit-Legal/issues">github.com/adittrp/CartSplit-Legal/issues</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a> · <a href="terms.html#refunds">Refunds</a></p>
+      <p>Contact: <a href="mailto:adittrp08@gmail.com">adittrp08@gmail.com</a></p>
+      <p>Not affiliated with H‑E‑B, Walmart, Target, Amazon or other retailers. Store names are their owners' trademarks.</p>
+    </div>
+  </footer>
+</body>
+</html>

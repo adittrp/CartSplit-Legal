@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CartSplit — split a shared cart while you shop</title>
+  <meta name="description" content="CartSplit is a Chrome extension that splits a shared grocery or delivery order among roommates, friends or family while you shop. Free to use; CartSplit Pro is a one-time $4.99 purchase." />
+  <link rel="icon" href="assets/icon-128.png" />
+  <link rel="stylesheet" href="assets/site.css" />
+  <script>
+    // Swap this for the Chrome Web Store listing URL once the listing is live.
+    const CHROME_STORE_URL = "";
+    document.addEventListener('DOMContentLoaded', () => {
+      const a = document.getElementById('install');
+      if (CHROME_STORE_URL) {
+        a.href = CHROME_STORE_URL;
+        a.textContent = 'Add to Chrome';
+        a.removeAttribute('aria-disabled');
+      }
+    });
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="./"><img src="assets/icon-128.png" alt="" /> CartSplit</a>
+      <nav>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="hero">
+        <h1>Split a shared cart while you shop</h1>
+        <p>
+          CartSplit is a Chrome extension that splits an online grocery or delivery order among roommates, friends or family.
+          It reads the cart on the store's own site and keeps the split beside it: drag each item to whoever it's for, and everyone's total is ready before checkout.
+        </p>
+        <a id="install" class="button" aria-disabled="true">Coming soon to the Chrome Web Store</a>
+        <p class="aside">Works in Google Chrome. Your data stays in your browser — no account, no analytics, no tracking.</p>
+      </div>
+
+      <div class="shots" aria-label="Screenshots">
+        <img src="assets/assign.png" alt="The CartSplit side panel next to a cart: items dragged to Ada, Ben and Mia, with a shared section and running totals." width="1280" height="800" />
+        <img src="assets/totals.png" alt="The Totals tab: who owes what, the order summary with tax and tip, and the Copy breakdown button." width="1280" height="800" />
+        <img src="assets/pro.png" alt="The CartSplit Pro screen: one $4.99 purchase listing Smart auto-assign, Settle up, Fair charges and more." width="1280" height="800" />
+      </div>
+
+      <section aria-labelledby="how">
+        <h2 id="how">How it works</h2>
+        <ol class="steps">
+          <li>
+            <div>
+              <strong>Shop like you always do</strong>
+              <p>Open your store's website and add things to the cart. CartSplit reads the cart in Chrome's side panel as you go — it never changes your order and never checks out.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Drag items to people</strong>
+              <p>Each item goes to one person, gets shared by everyone, or is split by percentage or units. Tax, tip, fees and coupons are divided the way you choose.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Share who owes what</strong>
+              <p>Copy the breakdown into your group chat, or with Pro, keep running balances and settle up with Venmo, Cash App or PayPal links.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="stores" aria-labelledby="stores">
+        <h2 id="stores">Supported stores</h2>
+        <p>H‑E‑B, Walmart, Target, Costco, Sam's Club, DoorDash and Grubhub.</p>
+        <p class="beta">In beta: Instacart, Uber Eats and Amazon. CartSplit only reads a store after you enable it, and you can turn any store off again.</p>
+      </section>
+
+      <section aria-labelledby="pricing">
+        <h2 id="pricing">Free and Pro</h2>
+        <p class="price-line">
+          <strong>CartSplit Pro is $4.99, one time.</strong> No subscription — one purchase unlocks Pro for good, tied to your email.
+          There's a 7‑day free trial that needs only an email, no card. Payment is processed by <strong>Stripe</strong> through
+          <strong>ExtensionPay</strong> in a secure checkout tab, and Pro unlocks in the extension immediately after purchase.
+          Refunds within 14 days, no questions asked — see the <a href="terms.html#refunds">refund policy</a>.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">What you get</th>
+              <th scope="col">Free</th>
+              <th scope="col">Pro — $4.99 once</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Live cart reading, drag‑and‑drop splitting, unlimited people</td>
+              <td>Included</td>
+              <td>Included</td>
+            </tr>
+            <tr>
+              <td>Shared items and per‑item splits; charges split equally or by share</td>
+              <td>Included</td>
+              <td>Included</td>
+            </tr>
+            <tr>
+              <td>Copy breakdown for your group chat</td>
+              <td>Included</td>
+              <td>Included</td>
+            </tr>
+            <tr>
+              <td>Saved orders</td>
+              <td>Last 5</td>
+              <td>Unlimited</td>
+            </tr>
+            <tr>
+              <td>Smart auto‑assign: items place themselves from your past splits and rules</td>
+              <td>—</td>
+              <td>Included</td>
+            </tr>
+            <tr>
+              <td>Settle up: running balances, fewest payments, Venmo / Cash App / PayPal links</td>
+              <td>—</td>
+              <td>Included</td>
+            </tr>
+            <tr>
+              <td>Fair charges: tax split across taxable items only; tips and fees your way</td>
+              <td>—</td>
+              <td>Included</td>
+            </tr>
+            <tr>
+              <td>Spending insights, final receipt adjust, receipt image, CSV export, extra households</td>
+              <td>—</td>
+              <td>Included</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="faq" aria-labelledby="faq">
+        <h2 id="faq">Questions</h2>
+        <details>
+          <summary>Is Pro a subscription?</summary>
+          <p>No. Pro is a single $4.99 purchase. There is nothing recurring to cancel, and the purchase stays with your email at ExtensionPay so you can restore it in another browser.</p>
+        </details>
+        <details>
+          <summary>How does the free trial work?</summary>
+          <p>Start it from the extension's Unlock Pro screen. It needs only an email — no card — and lasts 7 days. When it ends, everything you made stays viewable; only the Pro tools switch off until you buy.</p>
+        </details>
+        <details>
+          <summary>How are payments handled?</summary>
+          <p>Checkout opens ExtensionPay's page in a new tab, where Stripe processes your card. CartSplit never sees your card details; ExtensionPay keeps only your email and whether you've paid or started a trial.</p>
+        </details>
+        <details>
+          <summary>How do refunds work?</summary>
+          <p>Email <a href="mailto:adittrp08@gmail.com">adittrp08@gmail.com</a> within 14 days of purchase and the $4.99 is refunded to your original payment method, no questions asked.</p>
+        </details>
+        <details>
+          <summary>Where does my data live?</summary>
+          <p>In your browser's extension storage. There are no CartSplit accounts or servers, no analytics, and nothing is uploaded. The <a href="privacy.html">privacy policy</a> lists exactly what is read and saved.</p>
+        </details>
+        <details>
+          <summary>Can CartSplit order or pay on a store's site?</summary>
+          <p>No. It only reads the cart on stores you enable. It never checks out, never changes your order, and never reads passwords or payment details.</p>
+        </details>
+        <details>
+          <summary>Do the people I split with need the extension?</summary>
+          <p>No. Only the person shopping runs CartSplit; everyone else just gets the breakdown, or a payment link if you use Settle up.</p>
+        </details>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a> · <a href="terms.html#refunds">Refunds</a></p>
+      <p>Contact: <a href="mailto:adittrp08@gmail.com">adittrp08@gmail.com</a></p>
+      <p>Not affiliated with H‑E‑B, Walmart, Target, Amazon or other retailers. Store names are their owners' trademarks.</p>
+    </div>
+  </footer>
+</body>
+</html>
